@@ -2,9 +2,12 @@
 
 ONGEKI flows across your terminal.
 
+![alt text](gekigeki.png)
+
 ## Usage
-```bash
-pip install ongeki
+
+git cloneしてね！その後下記のコマンドを実行しよう！
+(tinatuはチカチカします。直せませんでしたごめんなさい)
 
 
 # ONGEKI
